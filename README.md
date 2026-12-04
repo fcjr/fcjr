@@ -6,7 +6,7 @@ I'm currently attending the ~~Summer 2~~ Fall 2 batch of [Recurse Center](https:
 
 You can find more information about me and my work on my [personal website](https://frankchiarulli.com) or connect with me on [Twitter](https://twitter.com/_fcjr). You can find my other social media profiles on [Keyoxide](https://keyoxide.org/aspe:keyoxide.org:B7XY6WYUVDPUUVFTGGLC32BVYM).
 
-📝 **Latest blog post:** [Splitting USB-C: USB 3 and USB 2 on One Port](https://frankchiarulli.com/blog/splitting-usb-c/)
+📝 **Latest blog post:** [Is my computer post-quantum ready?](https://frankchiarulli.com/blog/post-quantum/)
 
 
 #### Recent Projects
