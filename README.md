@@ -12,9 +12,9 @@ You can find more information about me and my work on my [personal website](http
 #### Recent Projects
 | Repo | Description |
 | --- | --- |
+| [quilt](https://github.com/fcjr/quilt) | a private internet for people you trust |
 | [restorekit](https://github.com/fcjr/restorekit) | Reformat modern Apple products from any platform. |
 | [nix](https://github.com/fcjr/nix) | a macOS config via nix |
-| [cubie-a7z-case](https://github.com/fcjr/cubie-a7z-case) | Snap-fit case for the Radxa Cubie A7Z |
 
 ---
 
