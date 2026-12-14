@@ -12,8 +12,8 @@ You can find more information about me and my work on my [personal website](http
 #### Recent Projects
 | Repo | Description |
 | --- | --- |
-| [dk-link](https://github.com/fcjr/dk-link) | Use an Azure Kinect DK on a Mac |
 | [quilt](https://github.com/fcjr/quilt) | a private internet for people you trust |
+| [dk-link](https://github.com/fcjr/dk-link) | Use an Azure Kinect DK on a Mac |
 | [restorekit](https://github.com/fcjr/restorekit) | Reformat modern Apple products from any platform. |
 | [nix](https://github.com/fcjr/nix) | a macOS config via nix |
 
