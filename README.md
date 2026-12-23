@@ -12,6 +12,7 @@ You can find more information about me and my work on my [personal website](http
 #### Recent Projects
 | Repo | Description |
 | --- | --- |
+| [ch32-pico](https://github.com/fcjr/ch32-pico) | ch32 > rpi2040 |
 | [restorekit](https://github.com/fcjr/restorekit) | Reformat modern Apple products from any platform. |
 | [quilt](https://github.com/fcjr/quilt) | a private internet for people you trust |
 | [dk-link](https://github.com/fcjr/dk-link) | Use an Azure Kinect DK on a Mac |
