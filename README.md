@@ -12,11 +12,11 @@ You can find more information about me and my work on my [personal website](http
 #### Recent Projects
 | Repo | Description |
 | --- | --- |
+| [git-stack](https://github.com/fcjr/git-stack) | Stacked diffs for GitHub |
 | [browser](https://github.com/fcjr/browser) | What if the browser was yours? |
 | [quilt](https://github.com/fcjr/quilt) | a private internet for people you trust |
 | [ch32-pico](https://github.com/fcjr/ch32-pico) | ch32 > rpi2040 |
 | [restorekit](https://github.com/fcjr/restorekit) | Reformat modern Apple products from any platform. |
-| [dk-link](https://github.com/fcjr/dk-link) | Use an Azure Kinect DK on a Mac |
 
 ---
 
